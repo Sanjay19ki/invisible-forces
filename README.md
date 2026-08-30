@@ -1,146 +1,68 @@
 # 🌌 Invisible Forces — The Unseen Architecture of Reality
 
-<p align="center">
-  <img src="assets/hero_env.jpg" alt="Invisible Forces Hero Banner" width="100%" style="border-radius: 10px; border: 1px solid rgba(0,255,136,0.3);" />
-</p>
-
-<p align="center">
-  <strong>An editorial, cinematic, and scientific interactive web experience unveiling the invisible phenomena shaping our physical universe.</strong>
-</p>
-
-<p align="center">
-  <a href="https://sanjay19ki.github.io/invisible-forces/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-00ff88?style=for-the-badge&logo=github" alt="Live Demo"></a>
-  <img src="https://img.shields.io/badge/Architecture-3--Layer%20Depth-00e5ff?style=for-the-badge" alt="3-Layer Depth">
-  <img src="https://img.shields.io/badge/Audio-Web%20Audio%20API-ffb300?style=for-the-badge" alt="Web Audio API">
-  <img src="https://img.shields.io/badge/Performance-60%20FPS%20Canvas-00ff88?style=for-the-badge" alt="60 FPS">
-  <img src="https://img.shields.io/badge/Dependencies-Zero%20(Vanilla%20JS)-white?style=for-the-badge" alt="Zero Dependencies">
-</p>
+An editorial, cinematic, and scientific interactive web experience unveiling the invisible phenomena that shape our physical reality: light-speed packet rivers, domestic AC electricity, acoustic pressure waves, microscopic airborne chemistry, and internal biometric emotions.
 
 ---
 
-## 📖 Overview
+## 🎨 Visual Worlds & 3-Layer Depth Architecture
 
-Beneath our conscious awareness, five continuous invisible currents flow through every cubic meter of space: light-speed packet rivers, electromagnetic fields in our walls, acoustic pressure waves, microscopic airborne chemistry, and the unspoken emotional tides of human presence.
-
-**Invisible Forces** transforms these abstract scientific concepts into an immersive, museum-grade editorial web experience adhering strictly to the **No Blank Backgrounds** mandate and a **3-Layer Depth System**.
-
----
-
-## 🎨 3-Layer Visual Depth Architecture
-
-Every section is structured across three distinct optical depth planes:
-
-```
-+-----------------------------------------------------------------------------------+
-| LAYER 3: INTERACTIVE CANVAS SIMULATION                                            |
-|   Real-time packet routing, 60Hz AC current flow, acoustic reflections, PM2.5     |
-+-----------------------------------------------------------------------------------+
-| LAYER 2: ATMOSPHERIC & OPTICAL TEXTURES                                           |
-|   Volumetric haze, cooling mist, EMF aura, acoustic shimmer, dynamic smog, grain   |
-+-----------------------------------------------------------------------------------+
-| LAYER 1: CINEMATIC ENVIRONMENT                                                    |
-|   Photorealistic and architectural background environments anchoring each force   |
-+-----------------------------------------------------------------------------------+
-```
+Every section features a **3-tier visual depth structure**:
+1. **Layer 1: Base Environment**: High-definition photorealistic/architectural scene depicting the physical world of each force.
+2. **Layer 2: Atmospheric & Optical Layer**: Volumetric haze, cooling mist, EMF aura, acoustic shimmer, dynamic smog accumulation, and film grain.
+3. **Layer 3: Interactive Phenomenon Layer**: Real-time canvas physics simulation of the invisible phenomenon responding to user interactions.
 
 ---
 
-## 🔬 Section Breakdown & Scientific Matrix
+## 🔬 Section Specifications & Clickable Micro-Details
 
-| Section | Layer 1: Background Environment | Layer 2: Atmospheric Texture | Layer 3: Interactive Phenomenon | Interactive Micro-Cards |
-| :--- | :--- | :--- | :--- | :--- |
-| **00. HERO (Spectrum)** | Composite chamber with traces of all 5 forces | Volumetric green haze & micro-motes | Cursor-following Spectral Reveal Lens | Live coordinate scanner & force toggles |
-| **01. DATA (Network)** | Hyperscale subterranean server corridor | Server LED pulses & cooling mist | Photon packet routing engine & IXP grid | **Wi-Fi** (2.4–5GHz), **Fiber** (193THz), **5G** (600MHz–39GHz) |
-| **02. POWER (Electricity)** | Architectural cutaway with wall conduits | EMF thermal radiation & copper warmth | Pulsing 60Hz AC current flow & oscilloscope | **AC Current** (50/60Hz), **DC Current** (0Hz), **EMF** (0.1–100µT) |
-| **03. SOUND (Acoustics)** | Minimalist acoustic studio with monolithic speaker | Studio light shaft cutting acoustic air | 2D wave propagation & wall reflections | **Infrasound** (<20Hz), **Audible** (20–20kHz), **Ultrasound** (>20kHz) |
-| **04. AIR (Pollution)** | City street viewed through architectural window | Dynamic smog haze & contrast degradation | Brownian motion PM2.5/PM10 particulate soup | **PM2.5** (≤2.5µm), **PM10** (≤10µm), **VOCs** (Chemical Vapors) |
-| **05. MIND (Emotions)** | Atmospheric dark-green studio portrait chamber | Autonomic emotional aura & heart pulse | Biometric X-Ray reveal & neural particles | **Neural Alpha** (8–12Hz), **Neural Beta** (13–30Hz), **Vagal HRV** |
-| **06. SYNTHESIS (Closing)**| Panoramic unified horizon | Darkening twilight void | 5-Force master modulation matrix | Global matrix balance & master intensity |
+### 00. HERO // The Unseen Realm (All 5 Forces)
+* **Visual Environment**: Dark atmospheric composite chamber blending high-voltage power lines, fiber data pathways, acoustic ripples, floating air particles, and an editorial human silhouette.
+* **Interactivity**: Dynamic cursor-following **Spectral Reveal Lens** unmasking data streams, electrical oscillations, soundwaves, and biometric warmth with live coordinate telemetry.
 
----
+### 01. DATA // Subterranean Light (The Internet)
+* **Visual Environment**: Hyperscale subterranean server corridor with glowing server racks, overhead fiber cable trays, and world routing paths.
+* **Interactivity**: Clickable IXP routing nodes to inject photon packet bursts, adjustable bandwidth slider (100–500 Gbps), and technical micro-card HUD overlays:
+  * **Wi-Fi / Microwaves**: Frequency ($2.4\text{ GHz} - 5\text{ GHz}$), Wavelength ($6\text{ cm} - 12\text{ cm}$), Definition (*High-frequency electromagnetic waves propagating data wirelessly through interior space to device antennae*).
+  * **Fiber-Optic Light**: Frequency ($193\text{ THz}$), Speed ($\sim 200,000\text{ km/s}$ in glass), Definition (*Pulses of laser light undergoing total internal reflection inside silica glass threads to transport global data streams*).
+  * **Radio Waves / 5G**: Frequency ($600\text{ MHz} - 39\text{ GHz}$), Bandwidth (Up to $10\text{ Gbps}$), Definition (*Sub-$6\text{ GHz}$ and millimeter waves carrying low-latency cellular signals between network arrays and mobile receivers*).
 
-## 🕹️ Interactive Controls & Telemetry
+### 02. POWER // Domestic Conduits (Residential Grid)
+* **Visual Environment**: Architectural cross-section cutaway showing living space with glowing copper conduits embedded inside concrete walls.
+* **Interactivity**: Residential Circuit Console to toggle branch circuits (*Heat Pump, Luminaire, Induction Hob, EV Fast Charger*), trip/reset the main breaker with spark physics, monitor the live 60Hz AC oscilloscope, and access micro-card HUD overlays:
+  * **AC Current**: Frequency ($50\text{ Hz} / 60\text{ Hz}$), Voltage ($120\text{V} - 230\text{V}$), Definition (*Continuous directional reversal of electric charge allowing efficient high-voltage transmission over municipal grids into wall outlets*).
+  * **DC Current**: Frequency ($0\text{ Hz}$), Voltage ($5\text{V} - 20\text{V}$), Definition (*Unidirectional electrical flow supplied by batteries and transformer bricks to run solid-state microelectronics*).
+  * **EMF Field**: Field Intensity ($0.1\ \mu\text{T} - 100\ \mu\text{T}$), Definition (*Invisible magnetic flux generated around active conductors and inductive appliance motors during power consumption*).
 
-### 1. Audio Synthesis (Top Navigation)
-* Click **`AUDIO: MUTED`** to toggle the Web Audio API engine.
-* Procedural oscillators generate real-time spatial soundscapes (server fans, 60Hz hums, acoustic resonance, and cardiovascular pulses) that cross-fade automatically as you scroll.
+### 03. SOUND // Physical Acoustic Space
+* **Visual Environment**: Minimalist acoustic recording studio with monolithic speaker source and wooden diffuser slat walls.
+* **Interactivity**: 2D wave propagation & wall reflection physics engine, frequency slider (60Hz–2200Hz), reflection modes (*Diffusive Slats, Hard Reflection, Anechoic*), Web Audio acoustic synthesis, and micro-card HUD overlays:
+  * **Infrasound Waves**: Frequency ($< 20\text{ Hz}$), Wavelength ($> 17\text{ meters}$), Definition (*Deep acoustic pressure vibrations below human audition, propagating through room structures and subwoofers*).
+  * **Audible Acoustic Waves**: Frequency ($20\text{ Hz} - 20,000\text{ Hz}$), Speed ($\sim 343\text{ m/s}$), Definition (*Longitudinal pressure waves moving air molecules to bounce off walls and vibrate the human eardrum*).
+  * **Ultrasound Waves**: Frequency ($> 20\text{ kHz}$), Wavelength ($< 1.7\text{ cm}$), Definition (*High-frequency sound vibrations that bounce sharply off solid surfaces for spatial mapping*).
 
-### 2. Spectral Reveal Lens (Hero Section)
-* Move your cursor across the room to reveal the hidden composite forces.
-* Switch between spectral filters (`DATA`, `POWER`, `SOUND`, `MIND`, or `ALL 5 FORCES`).
+### 04. AIR // Atmospheric Particulates (Urban Air)
+* **Visual Environment**: Metropolitan city street viewed through architectural glass.
+* **Interactivity**: Brownian motion PM2.5/PM10 particulate soup, interactive AQI scrubber (5–500 AQI) with real-time smog haze accumulation, deployable **HEPA H14 Clean Vortex Field**, and micro-card HUD overlays:
+  * **PM2.5 Micro-Particles**: Size ($\le 2.5\ \mu\text{m}$), Behavior (*Suspended aerosol*), Definition (*Fine combustion particulates from vehicles and industrial sources that remain suspended in atmospheric air columns*).
+  * **PM10 Particulates**: Size ($\le 10\ \mu\text{m}$), Composition (*Dust, pollen, silica*), Definition (*Coarser atmospheric dust and organic matter that scatter light beams inside interior spaces*).
+  * **Volatile Organic Compounds (VOCs)**: State (*Gaseous Chemical Vapor*), Definition (*Invisible chemical emissions off-gassing from paints, furnishings, and fuels into indoor air*).
 
-### 3. Optical Packet Injection (Data Section)
-* Click anywhere on the network grid to inject photon packet bursts.
-* Adjust the throughput bandwidth slider from **100 Gbps to 500 Gbps**.
-* Click inspection chips to view exact optical specifications.
+### 05. MIND // Human Presence & Biometrics
+* **Visual Environment**: Editorial portrait silhouette in dark-green studio lighting.
+* **Interactivity**: **Biometric X-Ray Depth Slider** exposing internal bio-electric layers, and micro-card HUD overlays:
+  * **Neural Alpha Waves**: Frequency ($8\text{ Hz} - 12\text{ Hz}$), Definition (*Synchronized electrical brainwave oscillations associated with calm, conscious presence and relaxed focus*).
+  * **Neural Beta Waves**: Frequency ($13\text{ Hz} - 30\text{ Hz}$), Definition (*Rapid brainwave patterns associated with active analytical processing, heightened focus, or stress responses*).
+  * **Vagal Heart Rate Pulses**: Signal Type (*HRV Signal*), Definition (*Autonomic physiological micro-fluctuations governing emotional regulation, stress responses, and internal calm*).
 
-### 4. Residential Circuit Console (Electricity Section)
-* Toggle household branch circuits (*Heat Pump, Luminaire, Induction Hob, EV Fast Charger*).
-* Test the **Trip Main Breaker** switch to watch the live sinusoidal oscilloscope de-energize.
-
-### 5. Acoustic Wave Reflection (Sound Section)
-* Adjust oscillator frequency from **60 Hz (Bass) to 2200 Hz (Treble)**.
-* Toggle wall boundary reflection modes (*Diffusive Slats, Hard Concrete, Anechoic Absorber*).
-* Click the room to trigger expanding acoustic pressure waves.
-
-### 6. Particulate Haze & HEPA Purifier (Air Pollution Section)
-* Drag the AQI scrubber from **5 (Alpine Air) to 500 (Hazardous Smog)** to observe real-time atmospheric opacity and contrast degradation.
-* Click **Deploy HEPA Vortex Field** to clean the air around your cursor.
-
-### 7. Biometric Emotional Reveal (Mind Section)
-* Drag the **Biometric X-Ray Depth Slider** to reveal internal neural turbulence beneath the serene silhouette.
-* Select emotional archetypes (*Calm Coherence, Subtle Anxiety, Deep Focus, Euphoric Resonance*).
-
----
-
-## 📁 Directory Structure
-
-```
-invisible-forces/
-├── index.html                   # Semantic HTML5 layout with HUD architecture
-├── style.css                    # Cinematic typography, 3-layer depth, glassmorphism
-├── app.js                       # Universal bundle with zero CORS restrictions
-├── serve.py                     # High-performance local Python HTTP server
-├── start-server.bat             # 1-Click launcher for Windows
-├── assets/
-│   ├── hero_env.jpg             # Composite chamber environment
-│   ├── data_env.jpg             # Subterranean server corridor
-│   ├── electricity_env.jpg      # Architectural home cutaway
-│   ├── sound_env.jpg            # Minimalist acoustic studio
-│   └── pollution_env.jpg        # Metropolitan architectural window
-└── src/                         # Modular source code
-    ├── main.js                  # App bootstrap & event wiring
-    ├── audio.js                 # Web Audio spatial synthesizer
-    ├── layers/                  # Canvas 2D simulation layers
-    └── utils/                   # Simplex noise & telemetry helpers
-```
+### 06. SYNTHESIS // Five-Force Master Orchestration
+* **Visual Environment**: Dark unified horizon void fading all five forces together.
+* **Interactivity**: Master modulation console allowing independent balance of all 5 forces before fading the orchestra to quiet darkness.
 
 ---
 
-## 🚀 How to Run Locally
-
-### Method 1: Instant Offline View (Zero Dependencies)
-Simply **double-click `index.html`** in File Explorer. The application works completely offline with zero installation or build steps.
-
-### Method 2: 1-Click Batch Launcher (Windows)
-Double-click **`start-server.bat`** to start the local server and automatically open **`http://localhost:8080`**.
-
-### Method 3: Run via Terminal
-```bash
-python serve.py
-```
-Open **[http://localhost:8080](http://localhost:8080)** or **[http://127.0.0.1:8080](http://127.0.0.1:8080)**.
-
----
-
-## 🌐 Deploy to GitHub Pages
-
-1. Go to your repository settings &rarr; **Pages**.
-2. Set source to **Deploy from a branch**, select branch **`main`**, and folder **`/(root)`**.
-3. Click **Save**. The live URL will be ready at:
-   `https://<username>.github.io/invisible-forces/`
-
----
-
-## 📄 License
-MIT License &copy; 2026 Invisible Forces Observatory.
+## 🛠️ Built With
+* **Structure & Canvas**: HTML5 & Semantic Web Canvas 2D
+* **Physics & Waves**: Custom Simplex/Perlin Noise Fluid & Wave Waveform Simulation
+* **Audio Engine**: Web Audio API Spatial Synthesizer Engine
+* **Codebase Architecture**: Pure Vanilla JavaScript (Zero Build Friction / Zero Dependencies)
+* **Editorial Typography**: JetBrains Mono, Inter, Space Grotesk
