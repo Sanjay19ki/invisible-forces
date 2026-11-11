@@ -4,7 +4,7 @@ An editorial, cinematic, and scientific interactive web experience unveiling the
 
 ---
 
-## 🎨 Visual Worlds & 3-Layer Depth Architecture
+## 🎨 Visual Worlds & 3-Layer Depth Architecture.
 
 Every section features a **3-tier visual depth structure**:
 1. **Layer 1: Base Environment**: High-definition photorealistic/architectural scene depicting the physical world of each force.
